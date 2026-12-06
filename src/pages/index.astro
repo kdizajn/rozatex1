@@ -1,0 +1,367 @@
+---
+---
+<!doctype html>
+<html lang="sr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RozaTex — Više od 20 godina tekstilnog zanata | Est. 2004</title>
+  <link rel="stylesheet" href="/styles/main.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/webp" href="/images/logo-rozatex.webp" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+</head>
+<body style="background-color: var(--bg-color); color: var(--text-color); font-family: 'Plus Jakarta Sans', sans-serif; position: relative; overflow-x: hidden;">
+
+  <!-- SVG Corner Ornaments -->
+  <div class="corner-ornament" style="position: fixed; top: 20px; left: 20px; width: 40px; height: 40px; pointer-events: none; z-index: 99; opacity: 0.18;">
+    <svg viewBox="0 0 100 100" fill="none" stroke="var(--text-color)" stroke-width="3">
+      <path d="M10 90 L10 10 L90 10" />
+      <circle cx="30" cy="30" r="10" />
+    </svg>
+  </div>
+  <div class="corner-ornament" style="position: fixed; top: 20px; right: 20px; width: 40px; height: 40px; pointer-events: none; z-index: 99; opacity: 0.18;">
+    <svg viewBox="0 0 100 100" fill="none" stroke="var(--text-color)" stroke-width="3">
+      <path d="M90 90 L90 10 L10 10" />
+      <circle cx="70" cy="30" r="10" />
+    </svg>
+  </div>
+
+  <!-- Header -->
+  <header style="position: sticky; top: 0; z-index: 100; background: rgba(245,240,230,0.96); backdrop-filter: blur(8px); border-bottom: 1px solid var(--border-color); padding: 1rem 2rem; display: flex; justify-content: space-between; align-items: center;">
+    <a href="/" style="display: flex; align-items: center; gap: 0.75rem; text-decoration: none; color: #242820;">
+      <img src="/images/logo-rozatex.webp" alt="RozaTex Logo" style="height: 38px; width: auto;" />
+      <span style="font-family: 'Cormorant Garamond', serif; font-size: 1.6rem; font-weight: 700; letter-spacing: 0.05em; color: #242820;">ROZATEX</span>
+    </a>
+    <nav style="display: flex; gap: 2.5rem; font-size: 0.95rem; font-weight: 500;" class="desktop-nav">
+      <a href="#asortiman" style="text-decoration: none; color: #242820;">Maloprodaja</a>
+      <a href="#namenska" style="text-decoration: none; color: #242820;">Veleprodaja</a>
+      <a href="#vez-i-stampa" style="text-decoration: none; color: #242820;">Vez i štampa</a>
+      <a href="#o-nama" style="text-decoration: none; color: #242820;">O nama</a>
+      <a href="#kontakt" style="text-decoration: none; color: #242820;">Kontakt</a>
+    </nav>
+    <div style="display: flex; align-items: center; gap: 1rem;">
+      <a href="/katalog" style="background: #242820; color: #F5F0E6; padding: 0.5rem 1.25rem; border-radius: 4px; font-size: 0.9rem; font-weight: 600; text-decoration: none;">Katalog (0)</a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section style="position: relative; min-height: 82vh; display: flex; align-items: center; justify-content: flex-start; text-align: left; background: #1c1e1a; color: #f5f0e6; overflow: hidden; padding: 5rem 4rem;">
+    <div style="position: absolute; inset: 0; background-image: url('/images/hero-tkanina.webp'); background-size: cover; background-position: center;"></div>
+    <div style="position: absolute; inset: 0; background: linear-gradient(90deg, rgba(28, 26, 23, 0.88) 0%, rgba(28, 26, 23, 0.65) 55%, rgba(28, 26, 23, 0.25) 100%);"></div>
+    
+    <div style="position: relative; z-index: 2; max-width: 800px;">
+      <div style="display: flex; gap: 0.75rem; flex-wrap: wrap; margin-bottom: 1.25rem;">
+        <span style="font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.15em; background: rgba(214, 195, 165, 0.2); color: #D6C3A5; padding: 0.35rem 0.85rem; border-radius: 50px; font-weight: 600; border: 1px solid rgba(214, 195, 165, 0.4);">EST. 2004</span>
+        <span style="font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.15em; background: rgba(255, 255, 255, 0.1); color: #fff; padding: 0.35rem 0.85rem; border-radius: 50px; font-weight: 600;">100% ČIST PAMUK & LIKRA</span>
+        <span style="font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.15em; background: rgba(255, 255, 255, 0.1); color: #fff; padding: 0.35rem 0.85rem; border-radius: 50px; font-weight: 600;">BEZ SINTETIKE</span>
+      </div>
+
+      <h1 style="font-family: 'Cormorant Garamond', serif; font-size: clamp(2.75rem, 6vw, 4.75rem); font-weight: 700; line-height: 1.1; margin: 0 0 1.5rem 0;">VIŠE OD 20 GODINA TEKSTILNOG ZANATA</h1>
+      
+      <p style="font-size: clamp(1.05rem, 2vw, 1.25rem); opacity: 0.9; margin: 0 0 2.5rem 0; max-width: 650px; font-weight: 300; line-height: 1.6;">
+        Vrhunska domaća proizvodnja pamučnih artikala bez sintetike. Spoj tradicije, besprekorne izrade i trajnosti za maloprodaju i veleprodaju.
+      </p>
+
+      <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+        <a href="/katalog" style="background: #8C6D46; color: #F5F0E6; padding: 0.85rem 2.25rem; border-radius: 4px; font-weight: 600; text-decoration: none; transition: background 0.2s; display: inline-flex; align-items: center; gap: 0.5rem;">Istraži kolekciju →</a>
+        <a href="#kontakt" style="background: #2F3629; color: #F5F0E6; border: 1px solid rgba(245,240,230,0.4); padding: 0.85rem 2.25rem; border-radius: 4px; font-weight: 600; text-decoration: none; transition: all 0.2s;">Veleprodaja / B2B upit</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sekcija 1: Asortiman (3 čiste kartice tačno po predlogu) -->
+  <section id="asortiman" style="padding: 5rem 2rem; max-width: 1300px; margin: 0 auto;">
+    <div style="margin-bottom: 3rem;">
+      <span style="font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.2em; color: var(--accent-color); display: block; margin-bottom: 0.5rem;">ASORTIMAN • VRHUNSKI KVALITET</span>
+      <h2 style="font-family: 'Cormorant Garamond', serif; font-size: 2.75rem; margin: 0; font-weight: 700;">Prirodni materijali, krojeni da traju</h2>
+    </div>
+
+    <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 2.5rem;" class="asortiman-grid">
+      
+      <!-- Kartica 1: Majice -->
+      <div style="background: #fff; border: 1px solid var(--border-color); border-radius: 8px; overflow: hidden; display: flex; flex-direction: column;">
+        <div style="display: flex; justify-content: space-between; align-items: center; padding: 1.25rem 1.5rem 0.5rem 1.5rem;">
+          <h3 style="font-family: 'Cormorant Garamond', serif; font-size: 1.5rem; margin: 0; font-weight: 700; text-transform: uppercase;">MAJICE</h3>
+          <span style="font-size: 0.85rem; font-weight: 600; color: #666;">220g/m²</span>
+        </div>
+        <p style="font-size: 0.85rem; color: #777; margin: 0 1.5rem 1rem 1.5rem;">heavyweight cotton</p>
+        <div style="aspect-ratio: 4/4.5; overflow: hidden; background: #f7f4ee; margin: 0 1rem 1rem 1rem; border-radius: 6px;">
+          <img src="/images/proizvodi/majice_bela_majica_sa_printom_15.webp" alt="Majice RozaTex" style="width: 100%; height: 100%; object-fit: cover;" />
+        </div>
+      </div>
+
+      <!-- Kartica 2: Duksevi -->
+      <div style="background: #fff; border: 1px solid var(--border-color); border-radius: 8px; overflow: hidden; display: flex; flex-direction: column;">
+        <div style="display: flex; justify-content: space-between; align-items: center; padding: 1.25rem 1.5rem 0.5rem 1.5rem;">
+          <h3 style="font-family: 'Cormorant Garamond', serif; font-size: 1.5rem; margin: 0; font-weight: 700; text-transform: uppercase;">DUKSEVI</h3>
+          <span style="font-size: 0.85rem; font-weight: 600; color: #666;">380g/m²</span>
+        </div>
+        <p style="font-size: 0.85rem; color: #777; margin: 0 1.5rem 1rem 1.5rem;">oversized loopback</p>
+        <div style="aspect-ratio: 4/4.5; overflow: hidden; background: #f7f4ee; margin: 0 1rem 1rem 1rem; border-radius: 6px;">
+          <img src="/images/proizvodi/duksevi_sivo_beli_maskirni_duks_sa_kapuljacom_03.webp" alt="Duksevi RozaTex" style="width: 100%; height: 100%; object-fit: cover;" />
+        </div>
+      </div>
+
+      <!-- Kartica 3: Trenerke -->
+      <div style="background: #fff; border: 1px solid var(--border-color); border-radius: 8px; overflow: hidden; display: flex; flex-direction: column;">
+        <div style="display: flex; justify-content: space-between; align-items: center; padding: 1.25rem 1.5rem 0.5rem 1.5rem;">
+          <h3 style="font-family: 'Cormorant Garamond', serif; font-size: 1.5rem; margin: 0; font-weight: 700; text-transform: uppercase;">TRENERKE</h3>
+          <span style="font-size: 0.85rem; font-weight: 600; color: #666;">400g/m²</span>
+        </div>
+        <p style="font-size: 0.85rem; color: #777; margin: 0 1.5rem 1rem 1.5rem;">heavy cotton</p>
+        <div style="aspect-ratio: 4/4.5; overflow: hidden; background: #f7f4ee; margin: 0 1rem 1rem 1rem; border-radius: 6px;">
+          <img src="/images/proizvodi/trenerke_siva_muska_trenerka_komplet_08.webp" alt="Trenerke RozaTex" style="width: 100%; height: 100%; object-fit: cover;" />
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Sekcija 2: Partneri i Namenska Proizvodnja (Marquee + 4 B2B kategorije) -->
+  <section id="namenska" style="background: var(--card-bg); padding: 5rem 2rem; border-top: 1px solid var(--border-color); border-bottom: 1px solid var(--border-color);">
+    <div style="max-width: 1300px; margin: 0 auto; text-align: center;">
+      <span style="font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.2em; color: var(--accent-color); display: block; margin-bottom: 1rem;">NAŠI KLIJENTI I PARTNERI</span>
+      
+      <!-- Beskonačna pokretna traka (Marquee) -->
+      <div class="marquee-container" style="overflow: hidden; width: 100%; margin-bottom: 4rem; position: relative; mask-image: linear-gradient(to right, transparent, black 10%, black 90%, transparent);">
+        <div class="marquee-track" style="display: flex; gap: 4rem; width: max-content; animation: marquee 35s linear infinite; align-items: center;">
+          <span style="font-family: 'Cormorant Garamond', serif; font-size: 1.5rem; font-weight: 700; opacity: 0.8; white-space: nowrap;">FK Vojvodina</span>
+          <span style="font-size: 1rem; opacity: 0.4;">•</span>
+          <span style="font-family: 'Cormorant Garamond', serif; font-size: 1.5rem; font-weight: 700; opacity: 0.8; white-space: nowrap;">AgroGroup</span>
+          <span style="font-size: 1rem; opacity: 0.4;">•</span>
+          <span style="font-family: 'Cormorant Garamond', serif; font-size: 1.5rem; font-weight: 700; opacity: 0.8; white-space: nowrap;">Beograd Marathon</span>
+          <span style="font-size: 1rem; opacity: 0.4;">•</span>
+          <span style="font-family: 'Cormorant Garamond', serif; font-size: 1.5rem; font-weight: 700; opacity: 0.8; white-space: nowrap;">ProSport</span>
+          <span style="font-size: 1rem; opacity: 0.4;">•</span>
+          <span style="font-family: 'Cormorant Garamond', serif; font-size: 1.5rem; font-weight: 700; opacity: 0.8; white-space: nowrap;">Zemun KK</span>
+          <span style="font-size: 1rem; opacity: 0.4;">•</span>
+          <!-- Duplicate for seamless loop -->
+          <span style="font-family: 'Cormorant Garamond', serif; font-size: 1.5rem; font-weight: 700; opacity: 0.8; white-space: nowrap;">FK Vojvodina</span>
+          <span style="font-size: 1rem; opacity: 0.4;">•</span>
+          <span style="font-family: 'Cormorant Garamond', serif; font-size: 1.5rem; font-weight: 700; opacity: 0.8; white-space: nowrap;">AgroGroup</span>
+          <span style="font-size: 1rem; opacity: 0.4;">•</span>
+          <span style="font-family: 'Cormorant Garamond', serif; font-size: 1.5rem; font-weight: 700; opacity: 0.8; white-space: nowrap;">Beograd Marathon</span>
+          <span style="font-size: 1rem; opacity: 0.4;">•</span>
+          <span style="font-family: 'Cormorant Garamond', serif; font-size: 1.5rem; font-weight: 700; opacity: 0.8; white-space: nowrap;">ProSport</span>
+          <span style="font-size: 1rem; opacity: 0.4;">•</span>
+          <span style="font-family: 'Cormorant Garamond', serif; font-size: 1.5rem; font-weight: 700; opacity: 0.8; white-space: nowrap;">Zemun KK</span>
+        </div>
+      </div>
+
+      <div style="text-align: left; margin-bottom: 2rem;">
+        <span style="font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.15em; color: var(--accent-color); font-weight: 600;">NAMENSKA & SPORTSKA PROIZVODNJA</span>
+        <h3 style="font-family: 'Cormorant Garamond', serif; font-size: 2rem; margin: 0.25rem 0 0 0; font-weight: 700;">Rešenja za klubove, preduzeća i brendove</h3>
+      </div>
+
+      <!-- 4 B2B Kartice sa 100% tačnim postojećim slikama -->
+      <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.5rem; text-align: left;" class="b2b-grid">
+        
+        <div style="background: #fff; padding: 1.25rem; border-radius: 8px; border: 1px solid var(--border-color); display: flex; flex-direction: column;">
+          <div style="aspect-ratio: 4/3; margin-bottom: 0.75rem; border-radius: 4px; overflow: hidden; background: #eee;">
+            <img src="/images/proizvodi/majice_bela_majica_sa_printom_15.webp" alt="Majice" style="width: 100%; height: 100%; object-fit: cover;" />
+          </div>
+          <h4 style="font-family: 'Cormorant Garamond', serif; font-size: 1.2rem; margin: 0 0 0.25rem 0; font-weight: 700;">Majice</h4>
+          <p style="font-size: 0.8rem; color: #555; margin: 0; line-height: 1.4;">crewneck cotton top</p>
+        </div>
+
+        <div style="background: #fff; padding: 1.25rem; border-radius: 8px; border: 1px solid var(--border-color); display: flex; flex-direction: column;">
+          <div style="aspect-ratio: 4/3; margin-bottom: 0.75rem; border-radius: 4px; overflow: hidden; background: #eee;">
+            <img src="/images/proizvodi/radna_odela_i_kecelje_radna_bluza_sa_dzepovima_01.webp" alt="Radna odela" style="width: 100%; height: 100%; object-fit: cover;" />
+          </div>
+          <h4 style="font-family: 'Cormorant Garamond', serif; font-size: 1.2rem; margin: 0 0 0.25rem 0; font-weight: 700;">Radna odela</h4>
+          <p style="font-size: 0.8rem; color: #555; margin: 0; line-height: 1.4;">heavy utility workwear/trousers</p>
+        </div>
+
+        <div style="background: #fff; padding: 1.25rem; border-radius: 8px; border: 1px solid var(--border-color); display: flex; flex-direction: column;">
+          <div style="aspect-ratio: 4/3; margin-bottom: 0.75rem; border-radius: 4px; overflow: hidden; background: #eee;">
+            <img src="/images/proizvodi/dresovi_beli_fudbalski_dres_02.webp" alt="Dresovi" style="width: 100%; height: 100%; object-fit: cover;" />
+          </div>
+          <h4 style="font-family: 'Cormorant Garamond', serif; font-size: 1.2rem; margin: 0 0 0.25rem 0; font-weight: 700;">Dresovi</h4>
+          <p style="font-size: 0.8rem; color: #555; margin: 0; line-height: 1.4;">sublimated team jerseys</p>
+        </div>
+
+        <div style="background: #fff; padding: 1.25rem; border-radius: 8px; border: 1px solid var(--border-color); display: flex; flex-direction: column;">
+          <div style="aspect-ratio: 4/3; margin-bottom: 0.75rem; border-radius: 4px; overflow: hidden; background: #eee;">
+            <img src="/images/proizvodi/trenerke_siva_muska_trenerka_komplet_08.webp" alt="Trenerke za trening" style="width: 100%; height: 100%; object-fit: cover;" />
+          </div>
+          <h4 style="font-family: 'Cormorant Garamond', serif; font-size: 1.2rem; margin: 0 0 0.25rem 0; font-weight: 700;">Trenerke</h4>
+          <p style="font-size: 0.8rem; color: #555; margin: 0; line-height: 1.4;">za polaznike i sportske pripreme</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Sekcija 3: Vez i štampa -->
+  <section id="vez-i-stampa" style="padding: 6rem 2rem; max-width: 1300px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 4rem; align-items: center;">
+    <div>
+      <span style="font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.2em; color: var(--accent-color); display: block; margin-bottom: 0.5rem;">VEZ I ŠTAMPA • ZANATSKA DORADA</span>
+      <h2 style="font-family: 'Cormorant Garamond', serif; font-size: 2.75rem; margin: 0 0 1.5rem 0; font-weight: 700;">Umetnost veza i preciznost štampe</h2>
+      <p style="font-size: 1.05rem; color: #555; line-height: 1.6; margin-bottom: 1.5rem;">
+        Custom personalizacija, mašinski vez, sitotisak i digitalna štampa najvišeg kvaliteta za prepoznatljiv vizuelni identitet vašeg brenda ili tima.
+      </p>
+      <a href="#kontakt" style="background: var(--text-color); color: #fff; padding: 0.75rem 1.75rem; border-radius: 4px; font-weight: 600; text-decoration: none; display: inline-block;">Pošaljite upit za izradu →</a>
+    </div>
+    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem;">
+      <div style="border-radius: 8px; overflow: hidden; background: #eee; aspect-ratio: 4/4;">
+        <img src="/images/proizvodi/vez_i_stampa_radionica_sa_masinom_za_vez_04.webp" alt="Mašinski vez RozaTex" style="width: 100%; height: 100%; object-fit: cover;" />
+      </div>
+      <div style="border-radius: 8px; overflow: hidden; background: #eee; aspect-ratio: 4/4;">
+        <img src="/images/proizvodi/vez_i_stampa_vezeni_detalji_sa_sivim_koncem_02.webp" alt="Vezeni detalji RozaTex" style="width: 100%; height: 100%; object-fit: cover;" />
+      </div>
+    </div>
+  </section>
+
+  <!-- Sekcija 4: Maloprodaja vs. Veleprodaja -->
+  <section style="background: var(--card-bg); padding: 6rem 2rem; border-top: 1px solid var(--border-color); border-bottom: 1px solid var(--border-color);">
+    <div style="max-width: 1300px; margin: 0 auto;">
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 3rem;">
+        
+        <div style="background: #fff; padding: 3rem; border-radius: 8px; border: 1px solid var(--border-color); display: flex; flex-direction: column;">
+          <div style="aspect-ratio: 16/9; margin-bottom: 1.5rem; border-radius: 6px; overflow: hidden; background: #eee;">
+            <img src="/images/proizvodi/ostalo_tekstilni_uzorci_i_materijali_01.webp" alt="Maloprodaja" style="width: 100%; height: 100%; object-fit: cover;" />
+          </div>
+          <span style="font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--accent-color); font-weight: 700; margin-bottom: 0.5rem;">MALOPRODAJA</span>
+          <h3 style="font-family: 'Cormorant Garamond', serif; font-size: 2rem; margin: 0 0 1rem 0; font-weight: 700;">Za svakodnevni luksuz</h3>
+          <p style="font-size: 0.95rem; color: #555; line-height: 1.6; margin-bottom: 2rem; flex-grow: 1;">
+            Small batch tailoring and the best basics, sourced using small-batch ordering. Naručite direktno.
+          </p>
+          <a href="/katalog" style="font-weight: 600; color: var(--text-color); text-decoration: none; display: inline-flex; align-items: center; gap: 0.5rem;">Kupite odmah →</a>
+        </div>
+
+        <div style="background: #fff; padding: 3rem; border-radius: 8px; border: 1px solid var(--border-color); display: flex; flex-direction: column;">
+          <div style="aspect-ratio: 16/9; margin-bottom: 1.5rem; border-radius: 6px; overflow: hidden; background: #eee;">
+            <img src="/images/proizvodi/tkanine_i_rolne_pamucne_rolne_u_magacinu_01.webp" alt="Veleprodaja" style="width: 100%; height: 100%; object-fit: cover;" />
+          </div>
+          <span style="font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--accent-color); font-weight: 700; margin-bottom: 0.5rem;">VELEPRODAJA</span>
+          <h3 style="font-family: 'Cormorant Garamond', serif; font-size: 2rem; margin: 0 0 1rem 0; font-weight: 700;">Za brendove i kompanije</h3>
+          <p style="font-size: 0.95rem; color: #555; line-height: 1.6; margin-bottom: 2rem; flex-grow: 1;">
+            Fabric sourcing, custom designs, source sourcing, 300 GSM for high-volume custom production.
+          </p>
+          <a href="#kontakt" style="font-weight: 600; color: var(--text-color); text-decoration: none; display: inline-flex; align-items: center; gap: 0.5rem;">Postanite partner →</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Istorijska traka / Galerija slika (kao na predlogu) -->
+  <div style="background: #1c1e1a; padding: 1.5rem 0; overflow: hidden;">
+    <div style="display: flex; gap: 1rem; width: max-content; animation: marquee 40s linear infinite;">
+      <img src="/images/proizvodi/vez_i_stampa_radionica_sa_masinom_za_vez_04.webp" alt="RozaTex" style="height: 120px; width: 180px; object-fit: cover; border-radius: 4px; opacity: 0.8;" />
+      <img src="/images/proizvodi/vez_i_stampa_vezeni_detalji_sa_sivim_koncem_02.webp" alt="RozaTex" style="height: 120px; width: 180px; object-fit: cover; border-radius: 4px; opacity: 0.8;" />
+      <img src="/images/proizvodi/ostalo_tekstilni_uzorci_i_materijali_01.webp" alt="RozaTex" style="height: 120px; width: 180px; object-fit: cover; border-radius: 4px; opacity: 0.8;" />
+      <img src="/images/proizvodi/tkanine_i_rolne_pamucne_rolne_u_magacinu_01.webp" alt="RozaTex" style="height: 120px; width: 180px; object-fit: cover; border-radius: 4px; opacity: 0.8;" />
+      <img src="/images/proizvodi/majice_bela_majica_sa_printom_15.webp" alt="RozaTex" style="height: 120px; width: 180px; object-fit: cover; border-radius: 4px; opacity: 0.8;" />
+      <img src="/images/proizvodi/duksevi_sivo_beli_maskirni_duks_sa_kapuljacom_03.webp" alt="RozaTex" style="height: 120px; width: 180px; object-fit: cover; border-radius: 4px; opacity: 0.8;" />
+      <!-- duplicate -->
+      <img src="/images/proizvodi/vez_i_stampa_radionica_sa_masinom_za_vez_04.webp" alt="RozaTex" style="height: 120px; width: 180px; object-fit: cover; border-radius: 4px; opacity: 0.8;" />
+      <img src="/images/proizvodi/vez_i_stampa_vezeni_detalji_sa_sivim_koncem_02.webp" alt="RozaTex" style="height: 120px; width: 180px; object-fit: cover; border-radius: 4px; opacity: 0.8;" />
+      <img src="/images/proizvodi/ostalo_tekstilni_uzorci_i_materijali_01.webp" alt="RozaTex" style="height: 120px; width: 180px; object-fit: cover; border-radius: 4px; opacity: 0.8;" />
+      <img src="/images/proizvodi/tkanine_i_rolne_pamucne_rolne_u_magacinu_01.webp" alt="RozaTex" style="height: 120px; width: 180px; object-fit: cover; border-radius: 4px; opacity: 0.8;" />
+    </div>
+  </div>
+
+  <!-- Kontakt sekcija -->
+  <section id="kontakt" style="padding: 6rem 2rem; max-width: 900px; margin: 0 auto; text-align: center;">
+    <span style="font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.2em; color: var(--accent-color); display: block; margin-bottom: 0.5rem;">Stupite u kontakt</span>
+    <h2 style="font-family: 'Cormorant Garamond', serif; font-size: 2.75rem; margin: 0 0 1rem 0; font-weight: 700;">Pošaljite Upit ili Porudžbinu</h2>
+    <p style="color: #666; margin-bottom: 3rem; font-size: 1.05rem;">
+      Kontaktirajte nas direktno putem telefona, Vibera, WhatsApp-a ili Email adrese.
+    </p>
+
+    <div style="display: flex; justify-content: center; gap: 2rem; flex-wrap: wrap; margin-bottom: 4rem;">
+      <a href="tel:0646430463" style="background: #fff; border: 1px solid var(--border-color); padding: 1.5rem 2.5rem; border-radius: 8px; text-decoration: none; color: inherit; font-weight: 600;">
+        📞 064 643 0463
+      </a>
+      <a href="mailto:m43info@gmail.com" style="background: #fff; border: 1px solid var(--border-color); padding: 1.5rem 2.5rem; border-radius: 8px; text-decoration: none; color: inherit; font-weight: 600;">
+        ✉️ m43info@gmail.com
+      </a>
+    </div>
+
+    <div style="display: flex; justify-content: center; gap: 2rem; font-size: 1rem; font-weight: 600;">
+      <a href="https://instagram.com/roza.tex" target="_blank" style="color: var(--accent-color); text-decoration: none;">Instagram: @roza.tex</a>
+      <a href="https://facebook.com/rozatex.ruma" target="_blank" style="color: var(--accent-color); text-decoration: none;">Facebook: rozatex.ruma</a>
+    </div>
+  </section>
+
+  <!-- Footer (tačno po predlogu) -->
+  <footer style="background: #1a1c18; color: #f5f0e6; padding: 5rem 2rem; border-top: 1px solid rgba(255,255,255,0.1);">
+    <div style="max-width: 1300px; margin: 0 auto; display: grid; grid-template-columns: 1.5fr repeat(3, 1fr); gap: 3rem;" class="footer-grid">
+      <div>
+        <div style="display: flex; align-items: center; gap: 0.75rem; margin-bottom: 1rem;">
+          <img src="/images/logo-rozatex.webp" alt="RozaTex" style="height: 32px; width: auto; filter: brightness(0) invert(1);" />
+          <span style="font-family: 'Cormorant Garamond', serif; font-size: 1.5rem; font-weight: 700;">ROZATEX</span>
+        </div>
+        <p style="margin: 0; font-size: 0.85rem; opacity: 0.7; line-height: 1.6;">
+          Aleksandra Travica PR Proizvodnja tekstilnih proizvoda RozaTex Ruma • Est. 2004<br>
+          100% čist pamuk i pamuk sa likrom • Bez sintetike
+        </p>
+      </div>
+      <div>
+        <h4 style="font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.15em; color: #D6C3A5; margin-top: 0; margin-bottom: 1.25rem;">PROIZVODI</h4>
+        <ul style="list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 0.75rem; font-size: 0.9rem; opacity: 0.8;">
+          <li><a href="/katalog" style="color: inherit; text-decoration: none;">Majice</a></li>
+          <li><a href="/katalog" style="color: inherit; text-decoration: none;">Duksevi</a></li>
+          <li><a href="/katalog" style="color: inherit; text-decoration: none;">Trenerke</a></li>
+          <li><a href="/katalog" style="color: inherit; text-decoration: none;">Rolke</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 style="font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.15em; color: #D6C3A5; margin-top: 0; margin-bottom: 1.25rem;">USLUGE</h4>
+        <ul style="list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 0.75rem; font-size: 0.9rem; opacity: 0.8;">
+          <li><a href="#vez-i-stampa" style="color: inherit; text-decoration: none;">Vez i Štampe</a></li>
+          <li><a href="#namenska" style="color: inherit; text-decoration: none;">Namenska proizvodnja</a></li>
+          <li><a href="#namenska" style="color: inherit; text-decoration: none;">Veleprodaja</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 style="font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.15em; color: #D6C3A5; margin-top: 0; margin-bottom: 1.25rem;">KONTAKT</h4>
+        <ul style="list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 0.75rem; font-size: 0.9rem; opacity: 0.8;">
+          <li><a href="tel:0646430463" style="color: inherit; text-decoration: none;">064 643 0463</a></li>
+          <li><a href="mailto:m43info@gmail.com" style="color: inherit; text-decoration: none;">m43info@gmail.com</a></li>
+          <li><a href="https://instagram.com/roza.tex" style="color: inherit; text-decoration: none;">@roza.tex</a></li>
+        </ul>
+      </div>
+    </div>
+    <div style="max-width: 1300px; margin: 3rem auto 0 auto; padding-top: 2rem; border-top: 1px solid rgba(255,255,255,0.08); text-align: center; font-size: 0.8rem; opacity: 0.5;">
+      © 2004–2026 ROZATEX. SVA PRAVA ZADRŽANA.
+    </div>
+  </footer>
+
+  <style>
+    @keyframes marquee {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+    .marquee-track:hover {
+      animation-play-state: paused;
+    }
+    @media (max-width: 900px) {
+      .asortiman-grid {
+        grid-template-columns: 1fr !important;
+      }
+      .b2b-grid {
+        grid-template-columns: repeat(2, 1fr) !important;
+      }
+      .footer-grid {
+        grid-template-columns: 1fr !important;
+        gap: 2rem !important;
+      }
+    }
+  </style>
+
+  <script>
+    gsap.to('.corner-ornament', {
+      rotation: 360,
+      duration: 30,
+      repeat: -1,
+      ease: 'none',
+      transformOrigin: 'center center'
+    });
+  </script>
+</body>
+</html>

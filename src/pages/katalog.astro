@@ -1,0 +1,97 @@
+---
+import products from '../data/products.json';
+---
+<!doctype html>
+<html lang="sr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Katalog proizvoda — RozaTex</title>
+  <link rel="stylesheet" href="/styles/main.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body style="background-color: var(--bg-color); color: var(--text-color); font-family: 'Plus Jakarta Sans', sans-serif;">
+  <header style="position: sticky; top: 0; z-index: 100; background: rgba(245,240,230,0.95); backdrop-filter: blur(8px); border-bottom: 1px solid var(--border-color); padding: 1rem 2rem; display: flex; justify-content: space-between; align-items: center;">
+    <a href="/" style="display: flex; align-items: center; gap: 0.75rem; text-decoration: none; color: inherit;">
+      <img src="/images/logo-r.svg" alt="RozaTex" style="height: 36px;" />
+      <span style="font-family: 'Cormorant Garamond', serif; font-size: 1.5rem; font-weight: 700; letter-spacing: 0.05em;">ROZATEX</span>
+    </a>
+    <nav style="display: flex; gap: 2rem; font-size: 0.95rem; font-weight: 500;">
+      <a href="/" style="text-decoration: none; color: inherit;">Početna</a>
+      <a href="/katalog" style="text-decoration: none; color: var(--accent-color); font-weight: 700;">Katalog</a>
+      <a href="/#kontakt" style="text-decoration: none; color: inherit;">Kontakt</a>
+    </nav>
+  </header>
+
+  <main style="max-width: 1400px; margin: 0 auto; padding: 4rem 2rem;">
+    <div style="text-align: center; margin-bottom: 3rem;">
+      <span style="font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.2em; color: var(--accent-color); display: block; margin-bottom: 0.5rem;">Kompletan Asortiman</span>
+      <h1 style="font-family: 'Cormorant Garamond', serif; font-size: 3rem; margin: 0; font-weight: 700;">Katalog Proizvoda RozaTex</h1>
+      <p style="color: #666; margin-top: 0.5rem; font-size: 1.1rem;">100% čist pamuk i pamuk sa likrom • Gramaže 220g/m² – 400g/m²</p>
+    </div>
+
+    <!-- Filter Buttons -->
+    <div id="filter-container" style="display: flex; flex-wrap: wrap; justify-content: center; gap: 0.75rem; margin-bottom: 3rem;">
+      <button class="filter-btn active" data-category="sve" style="padding: 0.5rem 1.25rem; border-radius: 4px; border: 1px solid var(--border-color); background: var(--accent-color); color: white; cursor: pointer; font-weight: 600; transition: all 0.2s;">Svi proizvodi</button>
+      <button class="filter-btn" data-category="majice" style="padding: 0.5rem 1.25rem; border-radius: 4px; border: 1px solid var(--border-color); background: #fff; color: var(--text-color); cursor: pointer; font-weight: 600; transition: all 0.2s;">Majice</button>
+      <button class="filter-btn" data-category="duksevi" style="padding: 0.5rem 1.25rem; border-radius: 4px; border: 1px solid var(--border-color); background: #fff; color: var(--text-color); cursor: pointer; font-weight: 600; transition: all 0.2s;">Duksevi</button>
+      <button class="filter-btn" data-category="trenerke" style="padding: 0.5rem 1.25rem; border-radius: 4px; border: 1px solid var(--border-color); background: #fff; color: var(--text-color); cursor: pointer; font-weight: 600; transition: all 0.2s;">Trenerke</button>
+      <button class="filter-btn" data-category="radna_odela" style="padding: 0.5rem 1.25rem; border-radius: 4px; border: 1px solid var(--border-color); background: #fff; color: var(--text-color); cursor: pointer; font-weight: 600; transition: all 0.2s;">Radna odela</button>
+      <button class="filter-btn" data-category="dresovi" style="padding: 0.5rem 1.25rem; border-radius: 4px; border: 1px solid var(--border-color); background: #fff; color: var(--text-color); cursor: pointer; font-weight: 600; transition: all 0.2s;">Dresovi</button>
+    </div>
+
+    <!-- Products Grid -->
+    <div id="product-grid" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 2rem;">
+      {products.map((p) => (
+        <div class="product-card" data-category={p.category} style="background: #fff; border: 1px solid var(--border-color); border-radius: 8px; overflow: hidden; display: flex; flex-direction: column; transition: transform 0.2s, box-shadow 0.2s;">
+          <div style="aspect-ratio: 4/5; overflow: hidden; background: #f0eae1; position: relative;">
+            <img src={p.image} alt={p.title} loading="lazy" style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.4s;" />
+            <span style="position: absolute; bottom: 10px; left: 10px; background: rgba(36,40,32,0.85); color: #fff; padding: 0.25rem 0.75rem; font-size: 0.75rem; border-radius: 4px; font-weight: 600;">100% Pamuk</span>
+          </div>
+          <div style="padding: 1.5rem; display: flex; flex-direction: column; flex-grow: 1;">
+            <span style="font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--accent-color); margin-bottom: 0.25rem;">{p.categoryName || p.category}</span>
+            <h3 style="font-family: 'Cormorant Garamond', serif; font-size: 1.35rem; margin: 0 0 0.5rem 0; font-weight: 700;">{p.title}</h3>
+            <p style="font-size: 0.85rem; color: #666; margin: 0 0 1.5rem 0; flex-grow: 1;">{p.description}</p>
+            <button onclick={`addToCart('${p.title}')`} style="width: 100%; padding: 0.75rem; background: var(--text-color); color: #fff; border: none; border-radius: 4px; font-weight: 600; cursor: pointer; transition: background 0.2s;">+ Dodaj u listu upita</button>
+          </div>
+        </div>
+      ))}
+    </div>
+  </main>
+
+  <footer style="background: #1a1c18; color: #f5f0e6; padding: 4rem 2rem; margin-top: 6rem; text-align: center;">
+    <p style="margin: 0; font-size: 0.9rem; opacity: 0.8;">© 2004–2026 RozaTex Ruma. Sva prava zadržana.</p>
+  </footer>
+
+  <script>
+    window.addToCart = function(title) {
+      alert('Proizvod "' + title + '" je dodat u listu upita!');
+    };
+
+    const buttons = document.querySelectorAll('.filter-btn');
+    const cards = document.querySelectorAll('.product-card');
+
+    buttons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        buttons.forEach(b => {
+          b.style.background = '#fff';
+          b.style.color = 'var(--text-color)';
+        });
+        btn.style.background = 'var(--accent-color)';
+        btn.style.color = '#fff';
+
+        const cat = btn.getAttribute('data-category');
+        cards.forEach(card => {
+          if (cat === 'sve' || card.getAttribute('data-category') === cat) {
+            card.style.display = 'flex';
+          } else {
+            card.style.display = 'none';
+          }
+        });
+      });
+    });
+  </script>
+</body>
+</html>
